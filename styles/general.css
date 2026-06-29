@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.section-title {
+  color: rgb(26, 107, 191);
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}

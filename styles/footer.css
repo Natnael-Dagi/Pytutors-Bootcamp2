@@ -1,0 +1,45 @@
+.footer {
+  background-color: rgb(245, 248, 252);
+  border-top: 1px solid rgb(221, 230, 239);
+  padding: 28px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.footer-title {
+  color: rgb(26, 107, 191);
+  font-weight: bold;
+  font-size: 15px;
+  margin: 0;
+}
+
+.footer-items {
+  display: flex;
+  gap: 40px;
+}
+
+.footer-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-item img {
+  width: 24px;
+  height: 24px;
+}
+
+.footer-item p {
+  margin: 0;
+  font-size: 13px;
+  color: rgb(26, 107, 191);
+}
+
+.item-label {
+  color: rgb(26, 107, 191);
+  font-weight: bold;
+  font-size: 12px;
+  margin-bottom: 2px;
+}

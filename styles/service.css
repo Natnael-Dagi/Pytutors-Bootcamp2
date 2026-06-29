@@ -1,0 +1,31 @@
+.services {
+  padding: 48px 60px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  
+}
+
+.card {
+  background-color: white;
+  border: 1px solid rgb(26, 107, 191);
+  border-radius: 8px;
+  padding: 28px 20px;
+  width: 200px;
+  text-align: center;
+}
+
+.card img {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 12px; 
+}
+.card p {
+  font-size: 13px;
+  color: rgb(26, 107, 191);
+  line-height: 1.5;
+}

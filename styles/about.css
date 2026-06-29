@@ -1,0 +1,12 @@
+.about {
+  padding: 48px 60px;
+  text-align: center;
+}
+
+.about p {
+  font-size: 14px;
+  color: rgb(26, 107, 191);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
